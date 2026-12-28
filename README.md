@@ -1,5 +1,7 @@
 # German A0 to A2 • Second edition teaching audit
 
+[Open the interactive textbook in your browser](https://yatokuu.github.io/german-a0-a2/)
+
 The first edition introduced the main grammar, but too many checks reused memorised lines. In particular, a learner could earn credit without understanding a new speaker or planning with another person. The revised course provides a structured route to everyday A2. Demonstrating that level still requires unfamiliar conversations, listening and writing with independent feedback.
 
 ## How to use the revised edition
