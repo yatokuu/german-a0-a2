@@ -55,3 +55,11 @@ Work through 1–15, try 35, return to 16–34 and then do 36 and 37. Each chapt
 Compare your first attempt on unfamiliar material with the [Council of Europe A2 descriptors](https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale). Use the original audio in [Goethe A1](https://www.goethe.de/en/m/spr/prf/ueb/pa1.html) and [Goethe A2](https://www.goethe.de/en/m/spr/prf/ueb/pa2.html) practice. Try [Goethe’s adult A2 writing tasks](https://bfu.goethe.de/a2_mod_2MX5/schreiben.php) before checking examples.
 
 A partner should change one detail mid-conversation. Check whether you can ask for clarification, adapt and confirm the new agreement. Ask for feedback on clarity, register and missing information. Repeat the task on another day without a script. The in-book score is for study only. Text fallback tests reading, synthetic voices cannot reproduce natural conversation, and free writing and speaking are self-assessed.
+
+## Optional German voices
+
+Under Settings → German voice, select ElevenLabs or Fish Audio. Use a restricted API key directly in the book on your trusted device. For ElevenLabs choose Find German voices or supply a voice ID. For Fish Audio supply a German voice reference ID. Use voice & preview generates a test line and can consume credits. Hear the preview before practising.
+
+Only the selected provider receives the printed German prompt and the parameters needed to synthesise it. The book never sends your study answers. An API key stays in tab memory and is excluded from backups. After reloading, cached clips can play offline and uncached lines fall back to the local device voice until reconnected. Cached audio is separate from JSON backups and can be removed in Settings. Live generation requires a provider account. Provider playback was tested with simulated responses.
+
+API references include [ElevenLabs create speech](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) and [Fish Audio text to speech](https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech).
