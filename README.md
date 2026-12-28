@@ -4,7 +4,7 @@ The first edition introduced the main grammar, but too many checks reused memori
 
 ## How to use the revised edition
 
-Download the HTML file and open it in a browser. Use the same file location and browser to keep local progress. Export a JSON backup before moving the file. A local German system voice is needed for synthetic speech. No account or connection is needed for the exercises. Outside links require internet access.
+Download the HTML file and open it in a browser. Use the same file location and browser to keep local progress. Export a JSON backup before moving the file. The default Thorsten voice plays directly from the HTML file. No installed German voice, API key or initial online playback is required. No account or connection is needed for the exercises. Outside links require internet access.
 
 Work through 1–15, try 35, return to 16–34 and then do 36 and 37. Each chapter now includes an extra explanation, an independent language check, a new reading, a new listening task and a spoken response. The three checkpoints add two writing tasks each. The first edition’s completions are kept separately because the tests have changed.
 
@@ -56,10 +56,16 @@ Compare your first attempt on unfamiliar material with the [Council of Europe A2
 
 A partner should change one detail mid-conversation. Check whether you can ask for clarification, adapt and confirm the new agreement. Ask for feedback on clarity, register and missing information. Repeat the task on another day without a script. The in-book score is for study only. Text fallback tests reading, synthetic voices cannot reproduce natural conversation, and free writing and speaking are self-assessed.
 
-## Optional German voices
+## Embedded German speech
+
+Download the full HTML file (14.6 MB) and open the downloaded copy in a browser. GitHub’s file preview does not run the textbook. Select **Settings → German voice → Thorsten · offline** if you have previously opted into another voice. The first launch of this edition selects Thorsten automatically. Normal and slow playback share the same recordings. Clearing the optional online clip cache does not remove them.
+
+The book contains 1,263 distinct MP3 clips, about 36 minutes of speech. Dialogue buttons combine the individual lines. The speech was rendered locally with Piper using [Thorsten High](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/high/MODEL_CARD) and the [Thorsten Voice project](https://github.com/thorstenMueller/Thorsten-Voice) German dataset released under CC0. The book includes the audio only. A single synthetic speaker performs all roles. Pronunciation of names, numbers and foreign words can vary. Use the linked listening resources for different speakers and natural conversations.
+
+## Optional online voices
 
 Under Settings → German voice, select ElevenLabs or Fish Audio. Use a restricted API key directly in the book on your trusted device. For ElevenLabs choose Find German voices or supply a voice ID. For Fish Audio supply a German voice reference ID. Use voice & preview generates a test line and can consume credits. Hear the preview before practising.
 
-Only the selected provider receives the printed German prompt and the parameters needed to synthesise it. The book never sends your study answers. An API key stays in tab memory and is excluded from backups. After reloading, cached clips can play offline and uncached lines fall back to the local device voice until reconnected. Cached audio is separate from JSON backups and can be removed in Settings. Live generation requires a provider account. Provider playback was tested with simulated responses.
+Only the selected provider receives the printed German prompt and the parameters needed to synthesise it. The book never sends your study answers. An API key stays in tab memory and is excluded from backups. After reloading, cached clips can play offline and uncached lines fall back to the embedded Thorsten voice until reconnected. Cached audio is separate from JSON backups and can be removed in Settings. Live generation requires a provider account. Provider playback was tested with simulated responses.
 
 API references include [ElevenLabs create speech](https://elevenlabs.io/docs/api-reference/text-to-speech/convert) and [Fish Audio text to speech](https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech).
