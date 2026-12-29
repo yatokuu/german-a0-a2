@@ -4,6 +4,14 @@
 
 The first edition introduced the main grammar, but too many checks reused memorised lines. In particular, a learner could earn credit without understanding a new speaker or planning with another person. The revised course provides a structured route to everyday A2. Demonstrating that level still requires unfamiliar conversations, listening and writing with independent feedback.
 
+## Inside Learn
+
+Every chapter opens with six shortcuts. Start with the grammar explanation, then use the highlighted examples to explain the choice of words. Review the vocabulary and listen to the dialogue. Read the new passage before opening the English translation, answer two comprehension questions, and retell the passage from memory.
+
+The 37 chapters now include 111 new annotated sentences, 37 original readings with audio, 148 contextual glossary entries and 74 additional reading questions. The 604 checked questions include these new reading tasks. The deck still contains 902 cards.
+
+The new lessons draw on [Deutsch im Blick](https://coerll.utexas.edu/dib/siteindex.php) and the University of Texas Grimm Grammar explanations of [accusative objects](https://coerll.utexas.edu/gg/gr/cas_03.html), [word order](https://coerll.utexas.edu/gg/gr/con_06.html), [subordinate clauses](https://coerll.utexas.edu/gg/gr/con_04.html) and [conversational past](https://coerll.utexas.edu/gg/gr/vcp_01.html).
+
 ## How to use the revised edition
 
 Download the HTML file and open it in a browser. Use the same file location and browser to keep local progress. Export a JSON backup before moving the file. The default Kerstin and Thorsten dialogue audio plays directly from the HTML file. No installed German voice, API key or initial online playback is required. No account or connection is needed for the exercises. Outside links require internet access.
@@ -60,9 +68,9 @@ A partner should change one detail mid-conversation. Check whether you can ask f
 
 ## Embedded German speech
 
-Download the full HTML file (15.2 MB) and open the downloaded copy in a browser. GitHub’s file preview does not run the textbook. Select **Settings → German voice → Kerstin + Thorsten · offline** if you have previously opted into another voice. The first launch of this edition selects the offline duo automatically. Normal and slow playback share the same recordings. Clearing the optional online clip cache does not remove them.
+Download the full HTML file (22.0 MB) and open the downloaded copy in a browser. GitHub’s file preview does not run the textbook. Select **Settings → German voice → Kerstin + Thorsten · offline** if you have previously opted into another voice. The first launch of this edition selects the offline duo automatically. Normal and slow playback share the same recordings. Clearing the optional online clip cache does not remove them.
 
-The book contains 1,303 embedded MP3 clips. Dialogue buttons combine the individual lines. The speech was rendered locally with Piper using [Thorsten High](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/high/MODEL_CARD) and the [Thorsten Voice project](https://github.com/thorstenMueller/Thorsten-Voice) German dataset released under CC0. The book includes the audio only. The female voice uses the [Kerstin Medium model](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/kerstin/medium/MODEL_CARD) trained on a CC0 German dataset. Kerstin and Thorsten alternate in the 37 opening dialogues, shorter recall exchanges and nine multi-speaker listening exercises. The current line is highlighted during offline lesson playback. In the four branching scenarios, selecting a reply plays it in Thorsten’s voice followed by Kerstin’s answer. Most standalone words retain Thorsten’s voice. Both speakers are synthetic. Nine revised dialogue lines may need fresh answers in an existing progress record. Pronunciation of names, numbers and foreign words can vary. Use the linked listening resources for different speakers and natural conversations.
+The book contains 1,449 embedded MP3 clips. Dialogue buttons combine the individual lines. The speech was rendered locally with Piper using [Thorsten High](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/thorsten/high/MODEL_CARD) and the [Thorsten Voice project](https://github.com/thorstenMueller/Thorsten-Voice) German dataset released under CC0. The book includes the audio only. The female voice uses the [Kerstin Medium model](https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/kerstin/medium/MODEL_CARD) trained on a CC0 German dataset. Kerstin and Thorsten alternate in the 37 opening dialogues, shorter recall exchanges and nine multi-speaker listening exercises. The current line is highlighted during offline lesson playback. In the four branching scenarios, selecting a reply plays it in Thorsten’s voice followed by Kerstin’s answer. Most standalone words retain Thorsten’s voice. Both speakers are synthetic. Nine revised dialogue lines may need fresh answers in an existing progress record. Pronunciation of names, numbers and foreign words can vary. Use the linked listening resources for different speakers and natural conversations.
 
 ## Optional online voices
 
